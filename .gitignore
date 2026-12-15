@@ -1,0 +1,7 @@
+__pycache__/
+.env
+data/
+venv/
+embedding.py
+.vscode/
+req_no_numpy.txt
